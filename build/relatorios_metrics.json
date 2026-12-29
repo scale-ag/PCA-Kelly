@@ -1,6 +1,6 @@
 {
-  "gerado_em": "28/12/2026 07:26",
-  "hoje": "2026-12-28",
+  "gerado_em": "29/12/2026 07:05",
+  "hoje": "2026-12-29",
   "periodo_dados": {
     "de": "2026-10-22",
     "ate": "2026-12-15"
@@ -12,6 +12,55 @@
   "ticket_medio_geral": 47.3,
   "periodos": {
     "hoje": {
+      "de": "2026-12-29",
+      "ate": "2026-12-29",
+      "total": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "ads": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [],
+      "top_anuncios": [],
+      "piores_anuncios": []
+    },
+    "ontem": {
       "de": "2026-12-28",
       "ate": "2026-12-28",
       "total": {
@@ -60,58 +109,9 @@
       "top_anuncios": [],
       "piores_anuncios": []
     },
-    "ontem": {
-      "de": "2026-12-27",
-      "ate": "2026-12-27",
-      "total": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "ads": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [],
-      "top_anuncios": [],
-      "piores_anuncios": []
-    },
     "3d": {
-      "de": "2026-12-26",
-      "ate": "2026-12-28",
+      "de": "2026-12-27",
+      "ate": "2026-12-29",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -159,8 +159,8 @@
       "piores_anuncios": []
     },
     "7d": {
-      "de": "2026-12-22",
-      "ate": "2026-12-28",
+      "de": "2026-12-23",
+      "ate": "2026-12-29",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -208,145 +208,57 @@
       "piores_anuncios": []
     },
     "14d": {
-      "de": "2026-12-15",
-      "ate": "2026-12-28",
+      "de": "2026-12-16",
+      "ate": "2026-12-29",
       "total": {
-        "gasto": 23.22,
-        "impr": 289.0,
-        "cliques": 5.0,
-        "pv": 4.0,
-        "ck": 1.0,
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 80.33,
-        "ctr": 0.0173,
-        "cpc": 4.64,
-        "cpv": 5.8,
-        "cr": 0.8,
-        "cpic": 23.22,
-        "vischk": 0.25,
-        "convchk": 0.0,
-        "convlp": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
         "cac": null,
-        "roas": 0.0,
+        "roas": null,
         "ticket": null
       },
       "ads": {
-        "gasto": 23.22,
-        "impr": 289.0,
-        "cliques": 5.0,
-        "pv": 4.0,
-        "ck": 1.0,
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 80.33,
-        "ctr": 0.0173,
-        "cpc": 4.64,
-        "cpv": 5.8,
-        "cr": 0.8,
-        "cpic": 23.22,
-        "vischk": 0.25,
-        "convchk": 0.0,
-        "convlp": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
         "cac": null,
-        "roas": 0.0,
+        "roas": null,
         "ticket": null
       },
-      "campanhas": [
-        {
-          "nome": "PCA | E4-VEN | P2-FRIO | VND | CBO | 2026-12-12 | Teste de LP - CostCap",
-          "gasto": 23.22,
-          "impr": 289.0,
-          "cliques": 5.0,
-          "pv": 4.0,
-          "ck": 1.0,
-          "vendas": 0,
-          "fat": 0.0,
-          "cpm": 80.33,
-          "ctr": 0.0173,
-          "cpc": 4.64,
-          "cpv": 5.8,
-          "cr": 0.8,
-          "cpic": 23.22,
-          "vischk": 0.25,
-          "convchk": 0.0,
-          "convlp": 0.0,
-          "cac": null,
-          "roas": 0.0,
-          "ticket": null
-        }
-      ],
-      "top_anuncios": [
-        {
-          "nome": "AD06",
-          "gasto": 12.03,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "AD16",
-          "gasto": 0.64,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "AD01",
-          "gasto": 0.76,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "AD02",
-          "gasto": 0.01,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "AD08",
-          "gasto": 9.5,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        }
-      ],
-      "piores_anuncios": [
-        {
-          "nome": "AD12",
-          "gasto": 0.01,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "AD15",
-          "gasto": 0.19,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "AD04",
-          "gasto": 0.05,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "AD09",
-          "gasto": 0.02,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        }
-      ]
+      "campanhas": [],
+      "top_anuncios": [],
+      "piores_anuncios": []
     },
     "30d": {
-      "de": "2026-11-29",
-      "ate": "2026-12-28",
+      "de": "2026-11-30",
+      "ate": "2026-12-29",
       "total": {
         "gasto": 401.94,
         "impr": 4336.0,
@@ -473,13 +385,6 @@
           "roas": 0.32
         },
         {
-          "nome": "AD06",
-          "gasto": 25.39,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
           "nome": "AD11",
           "gasto": 40.47,
           "vendas": 0,
@@ -489,6 +394,13 @@
         {
           "nome": "AD10",
           "gasto": 57.67,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "AD06",
+          "gasto": 25.39,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -534,7 +446,7 @@
     },
     "mes": {
       "de": "2026-12-01",
-      "ate": "2026-12-28",
+      "ate": "2026-12-29",
       "total": {
         "gasto": 401.94,
         "impr": 4336.0,
